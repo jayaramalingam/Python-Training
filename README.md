@@ -91,12 +91,16 @@ placement-training/
 
 - GCD (Greatest Common Divisor)
 - Amicable Number
+- Armstrong Number
 - Automorphic Number
 - Count Spaces in a String
 - Deficient Number
+- Disarium Number
+- Duck Number
+- Frequency of a Digit in a Number
+- Frequency of Characters in a String
 - Harshad Number
 - Lucas Series
-- Frequency of Digits
 - Spy Number
 - Strong Number
 
