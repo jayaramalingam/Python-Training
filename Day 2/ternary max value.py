@@ -1,0 +1,5 @@
+a=int(input("enter a number"))
+b=int(input("enter b number"))
+c=int(input("enter c number"))
+d=int(input("enter d number"))
+print("a is greater" if a>b and a>c and a>d else "b is greater" if b>a and b>c and b>d else "c is greaater" if c>a and c>b and c>d else "d is greater")

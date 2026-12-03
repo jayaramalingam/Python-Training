@@ -1,0 +1,5 @@
+p=int(input("enter principle amount"))
+r=float(input("enter the rate of interest"))
+t=float(input("enter the time"))
+compount_interest=(p(1+(r/100))**t)
+print(compount_interest)
