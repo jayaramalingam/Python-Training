@@ -5,7 +5,7 @@ A collection of Python practice programs, exercises, and daily assignments compl
 ## 📁 Repository Structure
 
 ```text
-placement-training/
+Python-Training/
 │
 ├── Assignment/
 │   ├── Day 1/
@@ -136,13 +136,13 @@ placement-training/
 2. Clone this repository:
 
 ```bash
-git clone https://github.com/jayaramalingam/placement-training.git
+git clone https://github.com/jayaramalingam/Python-Training.git
 ```
 
 3. Navigate to the repository folder:
 
 ```bash
-cd placement-training
+cd Python-Training
 ```
 
 4. Run any Python program:
