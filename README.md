@@ -32,6 +32,10 @@ Python-Training/
 │   ├── Number Theory
 │   └── String Operations
 │
+├── Day 5/
+│   ├── Pattern Printing
+│   └── Functions
+│
 └── .gitignore
 ```
 
@@ -103,6 +107,20 @@ Python-Training/
 - Lucas Series
 - Spy Number
 - Strong Number
+
+### Day 5 – Patterns & Functions
+
+- Armstrong Number (Using Function)
+- Continuous Number Triangle Pattern
+- Inverted Right-Angle Number Triangle Pattern
+- Inverted Right-Angle Star Triangle Pattern
+- Numbers with Repeated Digits up to N
+- Pyramid Star Pattern
+- Right-Angle Triangle (Same Number per Row)
+- Right-Angle Number Triangle Pattern
+- Right-Angle Star Triangle Pattern
+- Square Star Pattern
+- Strong Number (Using Function)
 
 ## 📝 Assignments
 
