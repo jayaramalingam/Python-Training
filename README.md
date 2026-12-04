@@ -1,4 +1,4 @@
-# Placement Training – Python Practice Programs
+# Python Practice Programs
 
 A collection of Python practice programs, exercises, and daily assignments completed during my placement training. This repository contains programs organized by training day, covering Python fundamentals, conditional statements, loops, number theory, and string operations.
 
