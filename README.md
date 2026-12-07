@@ -37,9 +37,8 @@ Python-Training/
 │   └── Functions
 │
 ├── Day 6/
-│   ├── String Iteration
-│   ├── String Methods
-│   └── String Slicing
+│   ├── String Iteration, Methods & Slicing
+│   └── Lists & List Comprehensions
 │
 └── .gitignore
 ```
@@ -127,13 +126,19 @@ Python-Training/
 - Square Star Pattern
 - Strong Number (Using Function)
 
-### Day 6 – String Manipulation & Slicing
+### Day 6 – Strings & Lists
 
+- List Comprehension (Multiples)
+- List Methods (`append`, `insert`, `extend`, `pop`, `remove`, `clear`)
+- Odd or Even Index Tagging
 - Print Letters of a Word with Index (Loop)
 - Print Letters of a Word (Loop)
+- List Operations (Count, Sum, Max, Sort)
 - String Methods
 - Reverse a String Using Slicing
 - String Slicing Operations
+- Student Management System (Menu-Driven List)
+- Convert List Strings to Uppercase
 
 ## 📝 Assignments
 
