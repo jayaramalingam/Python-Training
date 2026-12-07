@@ -1,0 +1,11 @@
+a="jayaramalingam"
+print(a.upper())
+print(a.lower())
+print(a.startswith("j"))
+print(a.endswith("m"))
+print(a.partition("ma"))
+print(a.removeprefix("jayara"))
+print(a.removesuffix("malingam"))
+print(a.center(18,"*"))
+print(a.ljust(18,"*"))
+print(a.rjust(18,"*"))

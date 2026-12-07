@@ -36,6 +36,11 @@ Python-Training/
 │   ├── Pattern Printing
 │   └── Functions
 │
+├── Day 6/
+│   ├── String Iteration
+│   ├── String Methods
+│   └── String Slicing
+│
 └── .gitignore
 ```
 
@@ -121,6 +126,14 @@ Python-Training/
 - Right-Angle Star Triangle Pattern
 - Square Star Pattern
 - Strong Number (Using Function)
+
+### Day 6 – String Manipulation & Slicing
+
+- Print Letters of a Word with Index (Loop)
+- Print Letters of a Word (Loop)
+- String Methods
+- Reverse a String Using Slicing
+- String Slicing Operations
 
 ## 📝 Assignments
 
