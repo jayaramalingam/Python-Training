@@ -128,8 +128,10 @@ Python-Training/
 
 ### Day 6 – Strings & Lists
 
+- Flatten Nested List
 - List Comprehension (Multiples)
 - List Methods (`append`, `insert`, `extend`, `pop`, `remove`, `clear`)
+- Zip Two Lists (Odd/Even Labeling)
 - Odd or Even Index Tagging
 - Print Letters of a Word with Index (Loop)
 - Print Letters of a Word (Loop)
