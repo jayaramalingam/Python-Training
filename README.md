@@ -12,7 +12,7 @@ Python-Training/
 │   ├── Day 2/
 │   ├── Day 3/
 │   ├── Day 4/
-│   └── exp1.py
+│   └── Day 5/
 │
 ├── Day 1/
 │   ├── Basic I/O
@@ -166,12 +166,6 @@ Python-Training/
 
 ## 📝 Assignments
 
-### General Assignment
-
-| File | Description |
-|---|---|
-| `exp1.py` | Age-Based Ticket Pricing |
-
 ### Day 1 Assignments
 
 | File | Description |
@@ -205,6 +199,17 @@ Python-Training/
 | `Find the Missing Numbers in a Given Numerical Range.py` | Find Missing Numbers in a Given Range |
 | `Find the Second-Largest Digit in a Given Number.py` | Find Second-Largest Digit in a Number |
 | `Find All Pairs of Digits Whose Sum Equals a Given Target.py` | Find Pairs of Digits Summing to Target |
+
+### Day 5 Assignments
+
+| File | Description |
+|---|---|
+| `Abundant and Deficient Numbers.py` | Classify Numbers up to N as Abundant or Deficient |
+| `Automorphic Number.py` | Check Whether a Number is Automorphic |
+| `Exactly Four Divisors.py` | Find Numbers up to N with Exactly Four Divisors |
+| `Find Missing Digits.py` | Find Digits (0–9) Missing from a Number |
+| `Product of Non-Zero Digits.py` | Product of Non-Zero Digits in a Number |
+| `Smith Number.py` | Check Whether a Number is a Smith Number |
 
 ## ▶️ How to Run
 
