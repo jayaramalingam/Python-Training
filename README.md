@@ -11,6 +11,7 @@ Python-Training/
 │   ├── Day 1/
 │   ├── Day 2/
 │   ├── Day 3/
+│   ├── Day 4/
 │   └── exp1.py
 │
 ├── Day 1/
@@ -196,6 +197,14 @@ Python-Training/
 | `Write a Python program to check whether a given number is prime 1 - Copy - Copy.py` | Check Whether a Number is Prime |
 | `Remove the last digit repeatedly and display the remaining number 2.py` | Repeatedly Remove Last Digit |
 | `Find the product of all digits in a given number 3.py` | Product of All Digits in a Number |
+
+### Day 4 Assignments
+
+| File | Description |
+|---|---|
+| `Find the Missing Numbers in a Given Numerical Range.py` | Find Missing Numbers in a Given Range |
+| `Find the Second-Largest Digit in a Given Number.py` | Find Second-Largest Digit in a Number |
+| `Find All Pairs of Digits Whose Sum Equals a Given Target.py` | Find Pairs of Digits Summing to Target |
 
 ## ▶️ How to Run
 
