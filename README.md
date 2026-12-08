@@ -10,6 +10,7 @@ Python-Training/
 ├── Assignment/
 │   ├── Day 1/
 │   ├── Day 2/
+│   ├── Day 3/
 │   └── exp1.py
 │
 ├── Day 1/
@@ -42,7 +43,8 @@ Python-Training/
 │
 ├── Day 7/
 │   ├── List Input & Indexing
-│   └── List Operations & Transformations
+│   ├── List Operations & Transformations
+│   └── Tuples & String Case Swapping
 │
 └── .gitignore
 ```
@@ -146,13 +148,20 @@ Python-Training/
 - Student Management System (Menu-Driven List)
 - Convert List Strings to Uppercase
 
-### Day 7 – List Operations & Practice
+### Day 7 – Lists, Tuples & Practice
 
 - Create a List from User Input
 - Average of List Elements
 - Access Element by Index
 - Move All Zeros to the End of a List
 - Sum of All Elements in a List
+- Difference Between Two Lists
+- Find Unique Elements in a List
+- Pair of Elements with Given Sum
+- Rotate a List by One
+- Tuple Slicing & Membership
+- Union and Intersection of Tuples
+- Swap Case (Uppercase/Lowercase) in a String
 
 ## 📝 Assignments
 
@@ -166,19 +175,27 @@ Python-Training/
 
 | File | Description |
 |---|---|
-| `exp1.py` | Print Two Numbers in Reverse Order |
-| `exp2.py` | Extract the Last Digit of a Number |
-| `exp3.py` | Celsius to Fahrenheit Conversion |
+| `Swap two numbers without using a third variable 1.py` | Print Two Numbers in Reverse Order / Swap |
+| `Find the last digit of a given number 2.py` | Extract the Last Digit of a Number |
+| `Convert Celsius temperature into Fahrenheit 3.py` | Celsius to Fahrenheit Conversion |
 
 ### Day 2 Assignments
 
 | File | Description |
 |---|---|
-| `exp1.py` | Age-Based Ticket Pricing |
-| `exp2.py` | Convert Days into Years and Weeks |
-| `exp3.py` | Calculate 5% GST and Total Amount |
-| `exp4.py` | Calculate Simple Interest |
-| `exp5.py` | Tiered Time-Based Charge Calculation |
+| `Calculate Movie Ticket Cost 1.py` | Age-Based Ticket Pricing |
+| `Convert Days 2.py` | Convert Days into Years and Weeks |
+| `Restaurant Bill 3.py` | Calculate 5% GST and Total Amount |
+| `Bank Interest 4.py` | Calculate Simple Interest |
+| `Parking Fee 5.py` | Tiered Time-Based Charge Calculation |
+
+### Day 3 Assignments
+
+| File | Description |
+|---|---|
+| `Write a Python program to check whether a given number is prime 1 - Copy - Copy.py` | Check Whether a Number is Prime |
+| `Remove the last digit repeatedly and display the remaining number 2.py` | Repeatedly Remove Last Digit |
+| `Find the product of all digits in a given number 3.py` | Product of All Digits in a Number |
 
 ## ▶️ How to Run
 
