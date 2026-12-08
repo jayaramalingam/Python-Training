@@ -1,6 +1,6 @@
 # Python Practice Programs
 
-A collection of Python practice programs, exercises, and daily assignments completed during my placement training. This repository contains programs organized by training day, covering Python fundamentals, conditional statements, loops, number theory, and string operations.
+A collection of Python practice programs, exercises, and daily assignments completed during my placement training. This repository contains programs organized by training day, covering Python fundamentals, conditional statements, loops, number theory, pattern printing, functions, strings, lists, and tuples.
 
 ## 📁 Repository Structure
 
@@ -47,7 +47,8 @@ Python-Training/
 │   ├── List Operations & Transformations
 │   └── Tuples & String Case Swapping
 │
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## 📚 Daily Practice Programs
@@ -78,6 +79,7 @@ Python-Training/
 - Name and Password Verification
 - Odd or Even
 - Positive, Negative or Zero
+- Positive, Negative or Zero (Ternary)
 - Tallest Candle
 - Ternary Basic Pay
 - Ternary Maximum Value
@@ -242,9 +244,9 @@ python "Day 4/GCD.py"
 
 - Understand Python fundamentals.
 - Improve logical thinking and problem-solving skills.
-- Practice conditional statements and loops.
-- Solve mathematical and number-based problems.
-- Develop programming skills through daily assignments.
+- Practice conditional statements, loops, and functions.
+- Solve mathematical, pattern-based, and number-theory problems.
+- Work with strings, lists, and tuples through daily practice and assignments.
 
 ---
 
