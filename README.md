@@ -40,6 +40,10 @@ Python-Training/
 │   ├── String Iteration, Methods & Slicing
 │   └── Lists & List Comprehensions
 │
+├── Day 7/
+│   ├── List Input & Indexing
+│   └── List Operations & Transformations
+│
 └── .gitignore
 ```
 
@@ -141,6 +145,14 @@ Python-Training/
 - String Slicing Operations
 - Student Management System (Menu-Driven List)
 - Convert List Strings to Uppercase
+
+### Day 7 – List Operations & Practice
+
+- Create a List from User Input
+- Average of List Elements
+- Access Element by Index
+- Move All Zeros to the End of a List
+- Sum of All Elements in a List
 
 ## 📝 Assignments
 

@@ -1,5 +1,4 @@
-# Student Management System
-stud = ["BALAJI", "25/05/2007", "B.TECH CSE"]
+stud = ["balu", "14/04/2006", "b.tech cse"]
 
 while True:
     print("\nCurrent Student Details:", stud)
@@ -41,4 +40,4 @@ while True:
             break
 
         case _:
-            print("Invalid choice! Please enter a number between 1 and 5.")
+            print("Invalid choice! Please enter a number between 1 and 5.")                  
