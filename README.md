@@ -12,7 +12,9 @@ Python-Training/
 │   ├── Day 2/
 │   ├── Day 3/
 │   ├── Day 4/
-│   └── Day 5/
+│   ├── Day 5/
+│   ├── Day 6/
+│   └── Day 7/
 │
 ├── Day 1/
 │   ├── Basic I/O
@@ -46,6 +48,11 @@ Python-Training/
 │   ├── List Input & Indexing
 │   ├── List Operations & Transformations
 │   └── Tuples & String Case Swapping
+│
+├── Day 8/
+│   ├── Sorting Algorithms
+│   ├── Matrix Traversal
+│   └── Array & List Problems
 │
 ├── .gitignore
 └── README.md
@@ -148,7 +155,6 @@ Python-Training/
 - String Methods
 - Reverse a String Using Slicing
 - String Slicing Operations
-- Student Management System (Menu-Driven List)
 - Convert List Strings to Uppercase
 
 ### Day 7 – Lists, Tuples & Practice
@@ -165,6 +171,15 @@ Python-Training/
 - Tuple Slicing & Membership
 - Union and Intersection of Tuples
 - Swap Case (Uppercase/Lowercase) in a String
+
+### Day 8 – Sorting, Matrix & Array Problems
+
+- Product of Array Except Self
+- Sort Strings in Ascending Order
+- Sort Colors
+- Sort Numbers in Ascending Order
+- Spiral Matrix Traversal
+- Compare Sum of First and Second Halves of a List
 
 ## 📝 Assignments
 
@@ -212,6 +227,21 @@ Python-Training/
 | `Find Missing Digits.py` | Find Digits (0–9) Missing from a Number |
 | `Product of Non-Zero Digits.py` | Product of Non-Zero Digits in a Number |
 | `Smith Number.py` | Check Whether a Number is a Smith Number |
+
+### Day 6 Assignments
+
+| File | Description |
+|---|---|
+| `student management system.py` | Menu-Driven Student Management System |
+
+### Day 7 Assignments
+
+| File | Description |
+|---|---|
+| `Find All Pairs with a Given Difference.py` | Find All Pairs with a Given Difference |
+| `Find the Longest Consecutive Sequence in a List.py` | Longest Consecutive Sequence Length |
+| `Group List Elements Based on Their Frequency.py` | Frequency Count of List Elements |
+| `Rearrange a List in Alternating Positive and Negative Order.py` | Alternating Positive and Negative Rearrangement |
 
 ## ▶️ How to Run
 
