@@ -175,11 +175,14 @@ Python-Training/
 ### Day 8 – Sorting, Matrix & Array Problems
 
 - Product of Array Except Self
+- Set Matrix Zeros
 - Sort Strings in Ascending Order
 - Sort Colors
 - Sort Numbers in Ascending Order
-- Spiral Matrix Traversal
+- Spiral Matrix Traversal (3x3)
+- Spiral Matrix Traversal (4x3 / 3x4)
 - Compare Sum of First and Second Halves of a List
+- Transpose / Rotate Matrix
 
 ## 📝 Assignments
 
