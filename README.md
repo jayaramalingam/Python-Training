@@ -1,6 +1,6 @@
 # Python Practice Programs
 
-A collection of Python practice programs, exercises, and daily assignments completed during my placement training. This repository contains programs organized by training day, covering Python fundamentals, conditional statements, loops, number theory, pattern printing, functions, strings, lists, and tuples.
+A collection of Python practice programs, exercises, and daily assignments completed during my placement training. This repository contains programs organized by training day, covering Python fundamentals, conditional statements, loops, number theory, pattern printing, functions, strings, lists, tuples, sets, and dictionaries.
 
 ## 📁 Repository Structure
 
@@ -14,7 +14,8 @@ Python-Training/
 │   ├── Day 4/
 │   ├── Day 5/
 │   ├── Day 6/
-│   └── Day 7/
+│   ├── Day 7/
+│   └── Day 8/
 │
 ├── Day 1/
 │   ├── Basic I/O
@@ -53,6 +54,10 @@ Python-Training/
 │   ├── Sorting Algorithms
 │   ├── Matrix Traversal
 │   └── Array & List Problems
+│
+├── Day 9/
+│   ├── Sets & Set Operations
+│   └── Dictionaries & Nested Records
 │
 ├── .gitignore
 └── README.md
@@ -184,6 +189,19 @@ Python-Training/
 - Compare Sum of First and Second Halves of a List
 - Transpose / Rotate Matrix
 
+### Day 9 – Sets & Dictionaries
+
+- Group Students by Exam Result (Dictionary)
+- Library Access & Role Permissions (Sets)
+- Mutual Friends & Friend Suggestions (Sets)
+- Nested Student Records Dictionary
+- Recipe Ingredient Checker (Set Difference)
+- Server Log Error Frequency Counter (Dictionary)
+- Empty Set Initialization & Type Check
+- College Student Management System (Nested Dictionary)
+- Transaction Pair Matching for Target Amount
+- Workshop Registration & Attendance Analysis (Sets)
+
 ## 📝 Assignments
 
 ### Day 1 Assignments
@@ -246,6 +264,12 @@ Python-Training/
 | `Group List Elements Based on Their Frequency.py` | Frequency Count of List Elements |
 | `Rearrange a List in Alternating Positive and Negative Order.py` | Alternating Positive and Negative Rearrangement |
 
+### Day 8 Assignments
+
+| File | Description |
+|---|---|
+| `Maximal Rectangle.py` | Maximal Rectangle Area in a Binary Matrix |
+
 ## ▶️ How to Run
 
 1. Install Python 3 on your computer.
@@ -279,7 +303,7 @@ python "Day 4/GCD.py"
 - Improve logical thinking and problem-solving skills.
 - Practice conditional statements, loops, and functions.
 - Solve mathematical, pattern-based, and number-theory problems.
-- Work with strings, lists, and tuples through daily practice and assignments.
+- Work with strings, lists, tuples, sets, and dictionaries through daily practice and assignments.
 
 ---
 
