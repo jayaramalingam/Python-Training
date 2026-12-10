@@ -191,8 +191,15 @@ Python-Training/
 
 ### Day 9 – Sets & Dictionaries
 
+- Anagram Word Grouping
+- Character Pattern Mapping (Isomorphic Strings)
+- Currency Converter & Bill Calculator
+- E-Commerce Cart & Stock Inventory
+- Election Vote Counter & Winner Declaration
 - Group Students by Exam Result (Dictionary)
+- First Non-Repeating Character
 - Library Access & Role Permissions (Sets)
+- Longest Consecutive Login Streak
 - Mutual Friends & Friend Suggestions (Sets)
 - Nested Student Records Dictionary
 - Recipe Ingredient Checker (Set Difference)
