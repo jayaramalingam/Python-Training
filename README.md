@@ -59,6 +59,10 @@ Python-Training/
 │   ├── Sets & Set Operations
 │   └── Dictionaries & Nested Records
 │
+├── Day 10/
+│   ├── Variable-Length Arguments (*args, **kwargs)
+│   └── Recursion
+│
 ├── .gitignore
 └── README.md
 ```
@@ -208,6 +212,16 @@ Python-Training/
 - College Student Management System (Nested Dictionary)
 - Transaction Pair Matching for Target Amount
 - Workshop Registration & Attendance Analysis (Sets)
+
+### Day 10 – Recursion & Variable-Length Arguments
+
+- Variable-Length Positional Arguments (`*args`)
+- Count Digits Using Recursion
+- Factorial Using Recursion
+- Variable-Length Keyword Arguments (`**kwargs`)
+- Power Calculation Using Recursion
+- Reverse a String Using Recursion
+- Sum of First N Natural Numbers Using Recursion
 
 ## 📝 Assignments
 
